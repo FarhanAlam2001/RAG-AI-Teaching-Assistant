@@ -1,0 +1,5 @@
+embeddings.joblib
+audios/*
+videos/*
+!audios/.gitkeep
+!videos/.gitkeep
